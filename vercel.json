@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "edge-worker",
+  "functions": {
+    "api/worker.js": {
+      "memory": 128,
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/worker" },
+    { "src": "/(.*)", "dest": "/api/worker", "headers": { "x-custom-header": ".*" } },
+    { "src": "/(.*)", "dest": "/api/worker" }
+  ],
+  "trailingSlash": false
+}

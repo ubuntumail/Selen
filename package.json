@@ -1,0 +1,11 @@
+{
+  "name": "edge-worker",
+  "version": "2.1.0",
+  "description": "Edge computing worker for data processing",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "echo 'Build complete'",
+    "start": "echo 'Worker started'"
+  }
+}
